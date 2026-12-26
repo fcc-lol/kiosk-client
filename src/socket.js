@@ -1,6 +1,6 @@
 import { io } from "socket.io-client";
 
-const SOCKET_SERVER_URL = process.env.REACT_APP_SOCKET_SERVER_URL;
+const SOCKET_SERVER_URL = import.meta.env.REACT_APP_SOCKET_SERVER_URL;
 
 export const SOCKET_EVENTS = {
   CHANGE_URL: "changeUrl",

@@ -1,4 +1,4 @@
-const API_BASE_URL = process.env.REACT_APP_API_SERVER_URL;
+const API_BASE_URL = import.meta.env.REACT_APP_API_SERVER_URL;
 
 const getApiKeyFromUrl = () => {
   const params = new URLSearchParams(window.location.search);
